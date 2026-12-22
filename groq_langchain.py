@@ -8,7 +8,7 @@ GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 # 1. Initialize the Groq model
 # Replace "YOUR_GROQ_API_KEY" with your actual key from console.groq.com
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile", 
+    model="openai/gpt-oss-120b", 
     groq_api_key=GROQ_API_KEY
 )
 

@@ -9,8 +9,8 @@ print("KEY =", GOOGLEGENERATIVEAI_API_KEY)
 
 # Get a free key at: https://aistudio.google.com
 llm = ChatGoogleGenerativeAI(
-    model="gemini-2.5-flash",
-    google_api_key=GOOGLEGENERATIVEAI_API_KEY)
+    model="gemini-2.5-flash", google_api_key=GOOGLEGENERATIVEAI_API_KEY
+)
 
-response = llm.invoke("Hello, are you working?")
+response = llm.invoke("Hello, are you working? Reply only: Yes")
 print(response.content)
